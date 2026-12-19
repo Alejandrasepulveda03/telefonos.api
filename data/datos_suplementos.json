@@ -1,0 +1,92 @@
+[
+  {
+    "id": "0001",
+    "nombre": "Proteína Whey",
+    "precio": 20.99,
+    "descripción": "Proteína de suero de leche en polvo.",
+    "stock": 50,
+    "peso": "1 kg",
+    "sabor": "Vainilla"
+  },
+  {
+    "id": "0002",
+    "nombre": "Creatina Monohidratada",
+    "precio": 18.5,
+    "descripción": "Creatina monohidratada en polvo.",
+    "stock": 35,
+    "peso": "300 g",
+    "sabor": "Sin sabor"
+  },
+  {
+    "id": "0003",
+    "nombre": "Proteína Caseína",
+    "precio": 27.9,
+    "descripción": "Proteína de caseína de absorción gradual.",
+    "stock": 22,
+    "peso": "900 g",
+    "sabor": "Chocolate"
+  },
+  {
+    "id": "0004",
+    "nombre": "BCAA en Polvo",
+    "precio": 21.75,
+    "descripción": "Mezcla en polvo de aminoácidos de cadena ramificada.",
+    "stock": 40,
+    "peso": "400 g",
+    "sabor": "Frutos rojos"
+  },
+  {
+    "id": "0005",
+    "nombre": "Glutamina",
+    "precio": 16.25,
+    "descripción": "L-glutamina en polvo para preparar bebidas.",
+    "stock": 28,
+    "peso": "500 g",
+    "sabor": "Sin sabor"
+  },
+  {
+    "id": "0006",
+    "nombre": "Pre-entreno",
+    "precio": 24.99,
+    "descripción": "Mezcla en polvo para consumir antes del entrenamiento.",
+    "stock": 18,
+    "peso": "300 g",
+    "sabor": "Naranja"
+  },
+  {
+    "id": "0007",
+    "nombre": "Proteína Vegana",
+    "precio": 26.4,
+    "descripción": "Proteína vegetal en polvo a base de guisante y arroz.",
+    "stock": 31,
+    "peso": "750 g",
+    "sabor": "Vainilla"
+  },
+  {
+    "id": "0008",
+    "nombre": "Omega 3",
+    "precio": 14.8,
+    "descripción": "Complemento alimenticio de aceite de pescado en cápsulas.",
+    "stock": 45,
+    "peso": "120 cápsulas",
+    "sabor": "Sin sabor"
+  },
+  {
+    "id": "0009",
+    "nombre": "Multivitamínico",
+    "precio": 12.6,
+    "descripción": "Complejo de vitaminas y minerales en tabletas.",
+    "stock": 60,
+    "peso": "90 tabletas",
+    "sabor": "Sin sabor"
+  },
+  {
+    "id": "0010",
+    "nombre": "Ganador de Masa",
+    "precio": 32.5,
+    "descripción": "Mezcla en polvo de carbohidratos y proteínas.",
+    "stock": 15,
+    "peso": "2 kg",
+    "sabor": "Fresa"
+  }
+]
